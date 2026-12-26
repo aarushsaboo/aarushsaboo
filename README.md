@@ -20,7 +20,7 @@
 </p>
 
 <h1 align="center">
-  Connect if you have something interesting to say!
+  Super nice to meet you :)
 </h1>
 
 <p align="center">
@@ -182,7 +182,7 @@
 
 $${\color{#AC3097}This \space profile \space is \space made \space by \space \color{#FF99EE}Aarush \space Saboo \color{#56565E} \space with \space \color{red}❤️}$$ -->
 
-<h2> 😎 &nbsp;A Little Bit About Me and My Interests</h2>
+<!-- <h2> 😎 &nbsp;A Little Bit About Me and My Interests</h2>
 
 ```yaml
 name: Aarush Saboo
@@ -290,7 +290,7 @@ hobbies: ["Gaming", "Cinema", "Reading", "Art", "Comedy"]
 
 </td></tr>
 </table>  
-<br/>  
+<br/>   -->
 
 
 <p align="center">
