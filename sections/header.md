@@ -19,7 +19,7 @@
 </p>
 
 <h1 align="center">
-  Connect if you have something interesting to say!
+  Super nice to meet you :)
 </h1>
 
 <p align="center">

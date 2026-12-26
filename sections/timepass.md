@@ -1,5 +1,5 @@
 
-<h2> 😎 &nbsp;A Little Bit About Me and My Interests</h2>
+<!-- <h2> 😎 &nbsp;A Little Bit About Me and My Interests</h2>
 
 ```yaml
 name: Aarush Saboo
@@ -107,7 +107,7 @@ hobbies: ["Gaming", "Cinema", "Reading", "Art", "Comedy"]
 
 </td></tr>
 </table>  
-<br/>  
+<br/>   -->
 
 
 <p align="center">
